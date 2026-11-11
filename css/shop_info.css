@@ -1,0 +1,11 @@
+@charset 'utf-8';
+
+.img img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.shop_info .row {
+    display: flex;
+}
