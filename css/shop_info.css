@@ -12,7 +12,6 @@
 }
 .shop_info .row {
     display: flex;
-    height: 300px;
     align-items: stretch;
 }
 .shop_info .col1 {
@@ -23,7 +22,6 @@
     line-height: 4;
 }
 .shop_info .col2 {
-    background-color: antiquewhite;
     width: 33%;
     text-align: center;
     letter-spacing: 0.08em;
@@ -33,13 +31,6 @@
     width: 34%;
     min-height: 200px;
     margin: 0 auto;
-    display: block;
-    border: 0;
-}
-.shop_info .col3 iframe {
-    width: 100%;
-    height: 100%;
-    min-height: 250px;
     display: block;
     border: 0;
 }
