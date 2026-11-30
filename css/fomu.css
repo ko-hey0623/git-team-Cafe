@@ -1,0 +1,19 @@
+@charset 'utf-8';
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.fomu .iken {
+    width: 80%;
+    height: 200px;
+    margin: 30px auto;
+    background-color: peachpuff;
+}
+.fomu .yoyaku {
+    width: 80%;
+    height: 400px;
+    margin: 30px auto;
+    background-color: peachpuff;
+}
