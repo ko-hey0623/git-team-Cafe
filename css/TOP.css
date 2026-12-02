@@ -47,7 +47,20 @@
     margin-top:20px;
 }
 .slogan{
-    width: 100%;
+    display: flex;
+}
+.slogan-bg{
+    width: 50%;
     height: 200px;
-    background-color: #E35C69;
+    background-color: #A47D58;
+    padding: 10px;
+}
+.slogan-img-box{
+    width: 50%;
+    height: 200px;
+}
+.slogan-img{
+    width: 100%;
+    object-fit: cover;
+    height: 200px;
 }
