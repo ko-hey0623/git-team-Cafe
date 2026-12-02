@@ -1,0 +1,53 @@
+@charset 'utf-8';
+
+.img-top{
+    width: 100%;
+    position: relative;
+}
+.site-content{
+    text-align: center;
+}
+.site-main{
+    padding: 10px 80px;
+}
+.site-news{
+    padding: 10px 120px;
+}
+.topimg{
+    width: 100%;
+    height: auto;
+}
+/*.topimg-text{
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+    font-size:3rem
+}*/
+.news-food{
+    background-color: #E35C69;
+    padding: 0 20px;
+    border-radius: 10px;
+    margin: 20px;
+}
+.news-info{
+    background-color: lightblue;
+    padding: 0 20px;
+    border-radius: 10px;
+    margin: 20px;
+}
+.news p{
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-align: left;
+    margin-left: 10px;
+}
+.news-end{
+    display: inline-block;
+    margin-top:20px;
+}
+.slogan{
+    width: 100%;
+    height: 200px;
+    background-color: #E35C69;
+}
