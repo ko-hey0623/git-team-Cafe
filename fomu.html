@@ -10,23 +10,70 @@
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Shippori+Mincho:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body class="fomu">
-    <h2>お問い合わせフォーム</h2>
+    <header class="site-header">
+    <div class="card-header-left">
+        <div class="title">
+            <h1>MIST&BEAN</h1>
+        </div>
+    </div>
+    <nav class="header-nav">
+        <ul>
+            <li><a href="TOP.html">TOP</a></li>
+            <li><a href="menu.html">MENU</a></li>
+            <li><a href="Event.html">EVENT</a></li>
+            <li><a href="shop_info.html">INFO</a></li>
+        </ul>
+    </nav>
+   </header>
+   <main class="site-main">
+    <div class="img">
+            <img src="img/fomu_top.jpg">
+            <div class="text">
+                <h1>MIST & BEAN</h1>
+                <p class="subtitle">申し込みフォーム</p>
+            </div>
+        </div>
+    <h2 class="h2">お問い合わせフォーム</h2>
     <div class="iken">
         <p>ご意見・ご感想</p>
-        <textarea></textarea>
+        <textarea class="review"></textarea>
+        <button>送信</button>
     </div>
     <h2>ご予約はこちらから</h2>
     <div class="yoyaku">
         <p>お名前（フルネームで）</p>
-        <textarea class="name"></textarea>
+        <input type="text">
         <p>電話番号</p>
-        <textarea class="phone"></textarea>
+        <input type="tel">
+        <p>日付</p>
+        <input type="date">
         <p>時間</p>
-        <textarea class="time"></textarea>
-        <p>何名様</p>
-        <textarea class="many"></textarea>
-        <p>その他</p>
+        <input type="time">
+        <p>何名様（最大8名様まで）</p>
+        <input type="number" min="1" max="8" value="1">
+        <p>その他（任意）</p>
         <textarea class="other"></textarea>
+        <button>予約を申し込む</button>
     </div>
+    </main>
+    <footer class="site-footer">
+    <div class="infoitems">
+            <div class="infoitem1">
+                <h2>交通アクセス</h2>
+                <p>JR「盛岡駅」の東口から出ておよそ15分</p>
+                <p>岩手県交通バス「中央通2丁目」からおよそ5分</p>
+            </div>
+            <div class="infoitem2">
+                <h2>駐車場について</h2>
+                <p>専用駐車場6台あり（店舗裏手）</p>
+                <p>※満車の場合は近隣のコインパーキングをご利用ください</p>
+            </div>
+        </div>
+    <div class="end">
+        <h2>お支払い方法</h2>
+        <p>現金　/　各種クレジットカード　/　電子マネー　/　QRコード決済</p>
+    </div>
+    <p class="copyrite">＠2026 MIST&BEAN</p>
+   </footer>
 </body>
 </html>
