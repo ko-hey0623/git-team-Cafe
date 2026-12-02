@@ -1,8 +1,45 @@
-@charset 'utf-8';
+@charset "UTF-8";
 
 body {
     margin: 0;
     background-color: #f8f4ec;
     color: #333333;
-    
+    font-family: 'Shippori Mincho', serif;
+}
+
+.menu-hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.menu-hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 64px;
+    font-weight: 400;
+    letter-spacing: 8px;
+    color: #40362d;
+}
+
+.menu-hero h1::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 1px;
+    background-color: #a18b70;
+}
+
+.menu-label {
+    font-family: 'Cinzel', serif;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 4px;
+    color: #8a735a;  
+}
+
+.menu-description {
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    color: #655b50;
+    line-height: 1.8;
 }
