@@ -26,6 +26,7 @@ body {
     width: 60px;
     height: 1px;
     background-color: #a18b70;
+    margin: 20px auto;
 }
 
 .menu-label {
@@ -42,4 +43,27 @@ body {
     letter-spacing: 2px;
     color: #655b50;
     line-height: 1.8;
+}
+
+.menu-nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-nav a {
+    text-decoration: none;
+    color: #40362d;
+    font-family: 'Cinzel', serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+    transition: color 0.5s;
+}
+
+.menu-nav a:hover {
+    color: #a18b70;
+
 }
