@@ -55,6 +55,15 @@
     background-color: #A47D58;
     padding: 10px;
 }
+.slogan-text-head{
+    color: white;
+    text-align: center;
+}
+.slogan-text-main{
+    color: white;
+    text-align: center;
+    margin-top: 20px
+}
 .slogan-img-box{
     width: 50%;
     height: 200px;
@@ -63,4 +72,32 @@
     width: 100%;
     object-fit: cover;
     height: 200px;
+}
+.site-menu h2{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.menu-flex{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(221, 207, 207);
+}
+.menu-flex-align{
+    justify-content: center;
+}
+.menu-img-box{
+    width: 55%;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 50%;
+    margin-top: 10px;
+    justify-content: center;
+    margin: auto;
+    margin-top: 20px;
+}
+.menu-img{
+    width: 100%;
+    object-fit: cover;
+    height: 200px;
+    transform: scale(2.0);
 }
