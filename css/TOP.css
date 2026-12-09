@@ -77,6 +77,9 @@
 .site-menu h2{
     margin-top: 60px;
 }
+.site-menu p{
+    color: #424242;
+}
 .menu-English{
     margin-bottom: 20px;
     font-size: 13px;
@@ -94,7 +97,7 @@
     width: 60%;
     height: 200px;
     overflow: hidden;
-    border-radius: 50%;
+    border-radius: 30%;
     margin-top: 10px;
     justify-content: center;
     margin: auto;
@@ -112,4 +115,9 @@
 }
 .site-end{
     display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+.site-end-map{
 }
