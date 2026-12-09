@@ -12,6 +12,7 @@
 }
 .site-news{
     padding: 10px 120px;
+    margin-bottom: 40px;
 }
 .topimg{
     width: 100%;
@@ -44,7 +45,7 @@
 }
 .news-end{
     display: inline-block;
-    margin-top:20px;
+    margin-top:30px;
 }
 .slogan{
     display: flex;
@@ -74,19 +75,23 @@
     height: 200px;
 }
 .site-menu h2{
-    margin-top: 20px;
+    margin-top: 60px;
+}
+.menu-English{
     margin-bottom: 20px;
+    font-size: 13px;
 }
 .menu-flex{
     display: flex;
     justify-content: center;
     background-color: rgb(221, 207, 207);
+    padding: 20px;
 }
 .menu-flex-align{
     justify-content: center;
 }
 .menu-img-box{
-    width: 55%;
+    width: 60%;
     height: 200px;
     overflow: hidden;
     border-radius: 50%;
@@ -100,4 +105,11 @@
     object-fit: cover;
     height: 200px;
     transform: scale(2.0);
+}
+.flyer-img{
+    width: 40%;
+    height: auto;
+}
+.site-end{
+    display: flex;
 }
