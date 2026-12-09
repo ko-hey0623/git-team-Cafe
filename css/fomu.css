@@ -5,15 +5,68 @@
     margin: 0;
     padding: 0;
 }
+.fomu .img {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+.fomu .img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.7);
+}
+.fomu .text {
+    position: absolute;
+    top: 40%;
+    left: 10%;
+    color: white;
+}
+.fomu .subtitle {
+    font-size: 30px;
+}
+.fomu h2 {
+    text-align: center;
+}
+.fomu .h2 {
+    margin-top: 40px;
+}
 .fomu .iken {
     width: 80%;
-    height: 200px;
+    height: 250px;
     margin: 30px auto;
+    padding: 20px;
     background-color: peachpuff;
+    text-align: center;
+    align-items: center;
+}
+.fomu .iken .review {
+    width: 80%;
+    height: 130px;
 }
 .fomu .yoyaku {
     width: 80%;
-    height: 400px;
+    min-height: 400px;
+    height: auto;
+    padding: 20px;
     margin: 30px auto;
     background-color: peachpuff;
+    text-align: center;
+    align-items: center;
+}
+.fomu input {
+    width: 200px;
+    height: 30px;
+    padding: 10px;
+}
+.fomu .yoyaku .other {
+    width: 70%;
+    height: 100px   ;
+}
+.fomu button {
+    width: 100px;
+    height: 40px;
+    display: block;
+    margin: 16px auto 0;
 }
